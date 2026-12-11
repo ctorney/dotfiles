@@ -36,10 +36,14 @@ vim.pack.add({
 				-- vim-slime config
 				if plugin.spec.name == "vim-slime" then
 					vim.g.slime_no_mappings = 1
-					vim.g.slime_target = "tmux"
+					vim.g.slime_target = "neovim"
 					vim.g.slime_default_config = { socket_name = "default", target_pane = "{right}" }
 					vim.g.slime_dont_ask_default = 1
 					vim.g.slime_bracketed_paste = 1
+               vim.g.slime_input_pid = false
+	    vim.g.slime_suggest_default = true
+	    vim.g.slime_menu_config = false
+	    vim.g.slime_neovim_ignore_unlisted = false
 					vim.keymap.set("n", "<leader>sl", "<cmd>SlimeSendCurrentLine<cr>j", { desc = "Send current line" })
 					vim.keymap.set("n", "<leader>sm", "<Plug>SlimeMotionSend", { desc = "Send motion" })
 				end

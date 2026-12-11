@@ -9,7 +9,7 @@ export ZSH_ASK_API_KEY=$OPENAI_API_KEY
 
 export MPLBACKEND=module://matplotlib-backend-terminal
 export MPLBACKEND_TRANSPARENT=1
-export MPLBACKEND_CHAFA_OPTS="-f kitty --passthrough tmux"
+export MPLBACKEND_CHAFA_OPTS="-f kitty"
 
 export HISTFILE=~/.zsh_history
 export HISTSIZE=100000
