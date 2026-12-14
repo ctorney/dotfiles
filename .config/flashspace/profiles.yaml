@@ -12,9 +12,6 @@ profiles:
     - name: Microsoft Teams
       bundleIdentifier: com.microsoft.teams2
       iconPath: /Applications/Microsoft Teams.app/Contents/Resources/AppIcon.icns
-    - name: Phone
-      bundleIdentifier: com.apple.mobilephone
-      iconPath: /System/Applications/Phone.app/Contents/Resources/AppIcon.icns
     symbolIconName: message
     openAppsOnActivation: false
   - id: 628914E9-2F7A-4CEE-8200-FEDFBBCA100D
@@ -36,13 +33,13 @@ profiles:
     symbolIconName: apple.terminal
     openAppsOnActivation: false
   - id: DBA2A4BD-BC06-4775-AAE3-CB7D86225C5D
-    name: SCRATCH
+    name: PREVIEW
     display: Built-in Retina Display
     apps:
-    - name: Spotify
-      bundleIdentifier: com.spotify.client
-      iconPath: /Applications/Spotify.app/Contents/Resources/AppIcon.icns
-    symbolIconName: square.fill
+    - name: Preview
+      bundleIdentifier: com.apple.Preview
+      iconPath: /System/Applications/Preview.app/Contents/Resources/AppIcon.icns
+    symbolIconName: ecg.text.page.fill
     openAppsOnActivation: false
   - id: 8489A1C5-447E-4E70-B8AD-BC0DF5497C82
     name: CALENDAR

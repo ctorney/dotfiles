@@ -4,7 +4,7 @@ font-thicken = true
 theme = luna
 macos-titlebar-style = "tabs"
 macos-window-buttons = "hidden"
-background-opacity = 0.70
+background-opacity = 0.90
 background-blur-radius = 100
 window-padding-x = 10
 window-padding-y = 0,0
@@ -14,6 +14,6 @@ quit-after-last-window-closed = true
 bell-features = no-title, no-attention, no-system
 keybind = ctrl+enter=unbind
 keybind = shift+enter=unbind
-shell-integration-features = no-cursor, ssh-env, ssh-terminfo
+shell-integration-features = no-cursor
 quick-terminal-position = center
 keybind = global:ctrl+grave_accent=toggle_quick_terminal

@@ -8,6 +8,11 @@ vim.opt.mouse = "a"
 vim.opt.showmode = false
 
 vim.schedule(function()
+  
+if (os.getenv('SSH_TTY') == nil)
+  then
+    vim.opt.clipboard:append('unnamedplus')
+  else
 vim.g.clipboard = {
 
   name = 'OSC 52',
@@ -30,6 +35,7 @@ vim.g.clipboard = {
 
 }
 vim.opt.clipboard:append('unnamedplus')
+end
 
 end)
 

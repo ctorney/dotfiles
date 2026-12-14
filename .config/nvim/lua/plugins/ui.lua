@@ -27,7 +27,17 @@ require("everforest").setup({
 
 
 require("luna").setup({
-  transparent = true
+  transparent = true,
+	on_highlights = function(hl, palette)
+		hl.NormalFloat = { bg = palette.none }
+    hl.FloatBorder = { fg = "#5c6370", bg = "NONE" }
+    hl.LineNr = { fg = "#605958" }
+    hl.WinSeparator = { fg = "#605958", bg = palette.none }
+
+		hl.FloatTitle = { bg = palette.none }
+		hl.Pmenu = {  fg = "#5c6370" }
+	end,
+  
 })
 
 vim.cmd.colorscheme("luna")
