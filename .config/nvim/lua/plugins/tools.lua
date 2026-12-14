@@ -9,7 +9,7 @@ require('vim._core.ui2').enable({
 })
 
 vim.pack.add({ "https://github.com/rachartier/tiny-cmdline.nvim" })
-require("tiny-cmdline").setup()
+require("tiny-cmdline").setup( { native_types = {}})
 
 vim.pack.add({
 	"https://github.com/folke/which-key.nvim",

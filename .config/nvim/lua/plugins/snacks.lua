@@ -77,7 +77,7 @@ Snacks.setup({
 	image = { enabled = true, force = true, doc = { enabled = false, inline = true, float = false } },
 	statuscolumn = { enabled = true },
 	picker = {
-		enabled = true,
+		enabled = false,
 		sources = {
 			marksman = {
 				finder = SnacksMarksman,
@@ -138,7 +138,7 @@ Snacks.setup({
 				},
 			},
 			explorer = {
-				enabled = true,
+				enabled = false,
 				tree = false,
 				follow_file = false,
 				layout = { preset = "default", preview = true },
@@ -219,9 +219,9 @@ vim.keymap.set("n", "<leader>fn", function()
 	Snacks.picker.notifications()
 end, { desc = "Notification History" })
 
-vim.keymap.set("n", "/", function()
-	Snacks.picker.lines({ layout = { preview = true, preset = "default" }, matcher = { fuzzy = false } })
-end, { desc = "Buffer lines" })
+-- vim.keymap.set("n", "/", function()
+-- 	Snacks.picker.lines({ layout = { preview = true, preset = "default" }, matcher = { fuzzy = false } })
+-- end, { desc = "Buffer lines" })
 
 vim.keymap.set("n", "<leader><CR>", function()
 	Snacks.picker.buffers({ sort_lastused = false, current = false })
